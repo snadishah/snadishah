@@ -38,7 +38,7 @@ I'm looking for **software engineering and AI engineering internships**.
     <td valign="top">
       <a href="https://mehndley.fly.dev"><img src="assets/mehndley.jpg" width="100%" alt="Mehndley: your wedding medley, made for you"></a>
       <h3>Mehndley</h3>
-      <p>Turns a stack of songs into one wedding medley in the browser. FFmpeg renders in the background and streams its progress live, so 30 minutes of desktop editing takes under 5.</p>
+      <p>Pick the songs, mark the part of each one you love, and get one wedding medley as an MP3. FFmpeg trims, blends and evens out the volume on the server.</p>
       <p><code>Node.js</code> <code>Express</code> <code>FFmpeg</code> <code>Docker</code></p>
       <p><a href="https://mehndley.fly.dev"><b>Open it</b></a> · <a href="https://github.com/snadishah/mehndley">Code</a></p>
     </td>
